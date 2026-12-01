@@ -1,3 +1,9 @@
+## [3.0.41](https://github.com/rvagg/ghreview/compare/v3.0.40...v3.0.41) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump the npm-minor-patch group across 1 directory with 5 updates ([#103](https://github.com/rvagg/ghreview/issues/103)) ([d83db8b](https://github.com/rvagg/ghreview/commit/d83db8b0d3be061c1db05f6396f9795599130958))
+
 ## [3.0.40](https://github.com/rvagg/ghreview/compare/v3.0.39...v3.0.40) (2026-12-01)
 
 ### Trivial Changes
