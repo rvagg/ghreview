@@ -1,3 +1,10 @@
+## [3.0.40](https://github.com/rvagg/ghreview/compare/v3.0.39...v3.0.40) (2026-12-01)
+
+### Trivial Changes
+
+* **deps:** bump ora from 9.4.1 to 10.0.0 ([#105](https://github.com/rvagg/ghreview/issues/105)) ([816ac87](https://github.com/rvagg/ghreview/commit/816ac87b6b3865d70313dbfcb65dd16785ce1c54))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#102](https://github.com/rvagg/ghreview/issues/102)) ([7335f34](https://github.com/rvagg/ghreview/commit/7335f34c032cb541c9ff1c6d16a97bb204729d24))
+
 ## [3.0.39](https://github.com/rvagg/ghreview/compare/v3.0.38...v3.0.39) (2026-11-02)
 
 ### Trivial Changes
