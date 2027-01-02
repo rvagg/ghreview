@@ -1,3 +1,12 @@
+## [3.0.42](https://github.com/rvagg/ghreview/compare/v3.0.41...v3.0.42) (2027-01-02)
+
+### Trivial Changes
+
+* **deps:** bump actions/setup-node ([#109](https://github.com/rvagg/ghreview/issues/109)) ([2555e8c](https://github.com/rvagg/ghreview/commit/2555e8c12d22b836786155deb11722341e9c1662))
+* **deps:** bump the npm-minor-patch group with 4 updates ([#110](https://github.com/rvagg/ghreview/issues/110)) ([3c2358e](https://github.com/rvagg/ghreview/commit/3c2358e0cf6c66f2bccef6c2afbd4e8b720b6c85))
+* **no-release:** don't release for devDep and Actions bumps ([#106](https://github.com/rvagg/ghreview/issues/106)) ([4798b5d](https://github.com/rvagg/ghreview/commit/4798b5d8a7c863a5a452da079de5cbd4ce26fd03))
+* run depsound from workflow_run ([#108](https://github.com/rvagg/ghreview/issues/108)) ([2bfb409](https://github.com/rvagg/ghreview/commit/2bfb409bba630281d00850d23c5730ecac25e6d2))
+
 ## [3.0.41](https://github.com/rvagg/ghreview/compare/v3.0.40...v3.0.41) (2026-12-01)
 
 ### Trivial Changes
